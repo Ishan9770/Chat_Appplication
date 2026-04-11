@@ -1,7 +1,6 @@
 // script.js — Nexus Stranger Chat Client
 
-const socket = io("https://nexus-chat-production.up.railway.app");
-
+const socket = io("https://chat-appplication-5v1u.onrender.com");
 let currentUser = "";
 let isConnected = false;
 let typingTimeout = null;
