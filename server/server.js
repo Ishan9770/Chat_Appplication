@@ -16,7 +16,7 @@ const server = http.createServer(app);
 
 const io = new Server(server, {
     cors: {
-        origin: "https://nexus-chat.netlify.app",
+        origin: "https://chat-appplication-5v9mg0tx9-ishan9770s-projects.vercel.app/",
         methods: ["GET", "POST"]
     }
 });
